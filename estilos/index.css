@@ -279,12 +279,12 @@ section.importante p{
 section.outro{
     display: grid;
     place-content: center;
-    padding: 10px 0px;
+    padding: 10px 10px 30px 10px;
     background-color: rgb(249, 246, 245);
 }
-section.outro img{
-    display: block;
-    width: 200px;
+section.outro p{
+    text-align: justify;
+    padding: 10px;
 }
 
 /*footer*/

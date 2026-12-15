@@ -79,6 +79,7 @@ section.projetos{
 section.outro{
     grid-area: 4 / 2 / span 1 / -1;
     border-radius: 40px 0px 0px 40px;
+    text-align: right;
 }
 section.importante{
     grid-area: 5 / 1 / span 3 / -1;
