@@ -41,13 +41,13 @@ header{
     text-align: center;
     padding-top: 20px;
     transition-duration: 4s;
-    background-color: white;
+    background-color: #dcdfe4;
 }
 #foto-perfil{
     display: block;
-    height: 140px;
+    width: 150px;
     margin: auto;
-    border-radius: 50%;
+    border-radius: 20px;
     border: 3.1px solid #d7d5e6;
     background-color: var(--cor1);
     transition-duration: 2s;
@@ -83,15 +83,21 @@ header h1{
     background-color: var(--cor2);
     padding: 10px;
     border-radius: 10px;
-    margin-top: 20px;
     color: var(--cor0);
+    width: 80%;
+    max-width: 500px;
+    margin: 20px auto auto auto;
 }
 #botao-baixar-curriculo:active{
+    background-color: var(--cor1);
+}
+#botao-baixar-curriculo:hover{
     background-color: var(--cor7);
+    transition-duration: 1s;
 }
 
 
-/*==================== CORPO =======================*/
+
 
 section#informacoes{
     padding: 10px;
@@ -108,10 +114,11 @@ section#informacoes strong.topico{
     display: block;
 }
 
-
+/*==================== CORPO =======================*/
 
 /* aside:
- Formação acadêmica + Cursos e Experiências */
+ Formação acadêmica + Cursos + Experiências */
+
 aside{
     text-align: justify;
     padding: 10px;
@@ -130,7 +137,7 @@ aside h2{
     font-size: 1.3em;
     border-radius: 0px 0% 20px 0px;
     padding: 8px;
-    margin: 0px 0px 10px -16px;
+    margin: 0px 0px 10px -5%;
     text-align: center;
     transition-duration: 4s;
 }
@@ -154,8 +161,10 @@ aside h3{
     border-radius: 10px;
 }
 
+
+/*================== Formação Acadêmica ==========================*/
 aside section.formacao{
-    margin: 0px 0px 50px 0px;
+    margin: 0px 0px 0px 0px;
     padding: 5px;
     background-color: rgba(255, 255, 255, 0.437);
     text-align: center;
