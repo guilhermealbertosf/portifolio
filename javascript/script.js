@@ -1,7 +1,7 @@
 
 AOS.init();
 
-let nfrases = [0,1,2,3,4,5]
+let nfrases = [0,1,2,3]
 
 let frases = [
     '"A vida só pode ser compreendida, olhando-se para trás; mas só pode ser vivida, olhando-se para frente."',
